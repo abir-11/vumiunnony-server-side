@@ -61,8 +61,6 @@ async function run() {
         // MongoDB ObjectId
         const mongoId = result.insertedId.toString();
 
-        
-
         res.send({
           success: true,
           insertedId: mongoId,
